@@ -1,0 +1,164 @@
+body {
+  background: #f8f9fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  position: relative;
+  width: 500px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+  padding: 40px 30px 50px;
+}
+
+h1 {
+  font-size: 30px;
+  color: #111827;
+}
+
+.signup{
+  cursor: pointer;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 50px;
+    
+}
+
+.button {
+    width: 100%;
+    height: 30px;
+    background-color: #ffffff;
+    color: white;
+    border: rgb(223, 223, 223) 2px solid;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.button:hover{
+    background-color: #f3f4f6;
+}
+
+.google{
+  color: black;
+}
+
+.apple{
+  color: black;
+}
+
+.or {
+    text-align: center;
+    font-weight: bold;
+    color: #6b7280;
+    margin-top: 30px;
+}
+
+a {
+    font-size: 20px;
+    padding: 10px;
+    background-color: #fafafa;
+    border: #49494920 2px solid;
+    border-radius: 5px;
+}
+
+.border-or {
+    border: #ffffff20 1px solid;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.line{
+    width: 150px;
+    border: #49494920 1px solid;
+    margin-top: 30px;
+}
+
+.email-txt{
+    margin-top: 20px;
+    text-align: left;
+    font-weight: bold;
+    color: #6b7280;
+}
+
+.password-txt{
+    margin-top: 20px;
+    text-align: left;
+    font-weight: bold;
+    color: #6b7280;
+    
+}
+
+input{
+    width: 100%;
+    height: 40px;
+    border: #49494920 2px solid;
+    border-radius: 5px;
+    margin-top: 5px;
+    padding-left: 10px;
+}
+
+.checklist{
+    margin-top: 20px;
+    text-align: left;
+    color: #6b7280;
+}
+
+input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+}
+
+.sign-in-button{
+    width: 100%;
+    height: 45px;
+    background-color: #2560e0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.sign-in-button:hover{
+    background-color: #7497f7;
+}
+
+.divider {
+    position: relative;
+    text-align: center;
+    margin: 28px 0;
+    font-size: 13px;
+    color: #999;
+    font-weight: 500;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #e0e0e0;
+    z-index: 1;
+}
+
+.divider span {
+    position: relative;
+    background: white;
+    padding: 0 12px;
+    z-index: 2;
+}
